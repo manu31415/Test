@@ -1,0 +1,7 @@
+{"level": 3, "use": "personal", "core": "time passed since 21:30, hours minutes and ticking seconds", "asked": "none", "theme": null, "manner": null, "play": false, "build": "tea",
+"ideas": [
+{"name": "Night lane", "body": "count, the thing is the day as a lane from 21:30 to 21:30", "move": "lane", "holds": "the filled part is the time passed", "own": false, "ground": ["#0B4F55", "#083E43", "#BDF0EA", "#0A3135", "#174A4F"], "rows": "none", "fit": 5, "calm": false},
+{"name": "Hour dots", "body": "count, the thing is 24 hours as dots", "move": "dots", "holds": "each lit dot is an hour passed", "own": false, "ground": ["#1F4FA3", "#183F85", "#CFE0FF", "#122F61", "#264679"], "rows": "none", "fit": 4, "calm": false},
+{"name": "Moon mark", "body": "count, the thing is a moon beside the time", "move": "symbol", "holds": "the moon marks the evening start", "own": false, "ground": ["#4A3F9E", "#3B3284", "#DCD6FF", "#2B2560", "#403879"], "rows": "none", "fit": 3, "calm": false},
+{"name": "Plain clock", "body": "count, type and one box", "move": "bar", "holds": "the box holds the start time", "own": false, "ground": ["#155E4B", "#104B3C", "#C5F2DF", "#0D3A2F", "#1D5343"], "rows": "none", "fit": 4, "calm": true}
+]}
